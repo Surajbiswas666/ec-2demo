@@ -1,0 +1,34 @@
+1. open gitbash
+2. chmod 400 "spring-boot-app-key.pem"
+3. ssh -i "spring-boot-app-key.pem" ec2-user@ec2-13-200-251-179.ap-south-1.compute.amazonaws.com
+4. open new git bash
+
+
+5.scp -I "spring-boot-app-key.pem" ec2Demo-0.0.1-SNAPSHOT.jar ec2-user@ec2-13-200-251-179.ap-south-1.compute.amazonaws.com:/home/ec2-user
+
+
+
+
+install java :
+# Update system packages
+sudo yum update -y
+
+# Install Amazon Corretto 21 (Java 21 LTS build from AWS)
+sudo yum install -y java-21-amazon-corretto
+
+# Verify installation
+java -version
+
+run the jar 
+java -jar jarname.jar
+
+
+
+
+
+
+
+Note: When terminal is closed , application also stops so to make the app running :
+
+
+
